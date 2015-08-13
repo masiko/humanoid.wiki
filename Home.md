@@ -24,4 +24,5 @@ The following steps were performed on Ubuntu 14.04 LTSx64.
 ## compile err
 
 * undefined reference to `__wrap_main'
+
     ./mbed is old => reexport program
